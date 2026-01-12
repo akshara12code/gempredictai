@@ -19,6 +19,9 @@ COPY app.py .
 COPY templates/ templates/
 COPY artifacts/ artifacts/
 COPY src/ src/
+COPY static/ static/
+COPY templates/ templates/
+
 
 # Expose port
 EXPOSE 5000
